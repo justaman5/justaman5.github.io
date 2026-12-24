@@ -1,0 +1,4 @@
+[submodule "portfolio/public"]
+	path = portfolio/public
+	url = git@github-personal:justaman5/justaman5.github.io.git
+	branch = main

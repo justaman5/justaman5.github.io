@@ -1,0 +1,37 @@
+baseURL = 'https://justaman5.github.io/'
+languageCode = 'en-us'
+title = "Portfolio"
+
+theme="hextra"
+
+[markup.goldmark.renderer]
+  unsafe = true    # allows HTML in your Markdown files
+
+[[menu.main]]               # each block is one top-bar link
+  name = "Projects"
+  pageRef = "/projects"     # points to content/projects
+  weight = 1                # lower numbers appear first
+
+[[menu.main]]
+  name = "About me"
+  pageRef = "/about"
+  weight = 2
+  
+[[menu.main]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 3
+  
+[[menu.main]]
+  name = "Search"
+  weight = 4
+  [menu.main.params]
+    type = "search"
+
+[[menu.main]]
+  name = "GitHub"
+  weight = 5
+  url = "https://github.com/justaman5"
+  [menu.main.params]
+    icon = "github"
+
