@@ -16,6 +16,5 @@ Over the years I've built many things, alone and with others. Some were small ex
 ## 📦 Inactive / Archived
 {{< cards >}}
   {{< card link="attack-on-titans" title="Titan Rebellion" subtitle="A Roblox game based on the popular anime Attack On Titan" >}}
-  {{< card link="decayed-realm" title="Decayed Realm" subtitle="A Roblox horror I helped to make with some other people." >}}
   {{< card link="mimic-ai" title="AI for horror games" subtitle="Some AI's for horror games I've made insipred by the game The Mimic." >}}
 {{< /cards >}}

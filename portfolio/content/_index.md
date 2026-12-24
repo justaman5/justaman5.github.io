@@ -35,7 +35,7 @@ layout: hextra-home
     <a href="contact/"><b>Contact</b><br>Where to find me</a>
   </div>
   <div class="intro">
-    <div class="photo"><img src="/images/me.jpeg" alt="Photo of Pol"></div>
+    <div class="photo"><img src="/images/me.jpeg" alt="Me"></div>
     <h1>Hi, I'm Pol 👋</h1>
     <p>Learning to be a future backend and low-level developer.</p>
   </div>
