@@ -1,6 +1,6 @@
 ---
 title: AI for Horror Games
-summary: "Active · a Neovim plugin to manage building projects."
+summary: "Inctive · Basic scripted AI for Roblox horror games."
 weight: 3
 ---
 
