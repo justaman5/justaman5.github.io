@@ -10,7 +10,12 @@ theme="PaperMod"
 [params.profileMode]          # PaperMod's home page
   enabled = true
   title = "Hi, I'm Pol 👋"
-  subtitle = "Learning to be a future backend and low-level developer."
+  subtitle = """
+Learning to be a future backend and low-level developer, studying SMX in Spain.<br>
+I spent 2-3 years making games on the Roblox engine, and now I'm focused on systems and servers.<br><br>
+**Skills:** C · C++ · Lua/Luau · Linux · Neovim<br>
+**Learning next:** Go · Rust · Python · Git and GitHub
+"""
   imageUrl = "images/me.jpeg"
   imageWidth = 260
   imageHeight = 260
