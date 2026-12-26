@@ -7,6 +7,7 @@ cover:
 ---
 
 A round-based **Roblox** game inspired by **Attack on Titan**, made by my friend **SynnH**.
+> *Titan Rebellion is made by SynnH. Shown here with their permission.*
 
 ## The game
 
