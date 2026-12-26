@@ -1,17 +1,10 @@
 ---
 title: Titan Rebellion
+summary: "Inactive · A Roblox game inspired by Attack on Titan"
+weight: 3          # lower goes first, so use 1 for your pinned one
+cover:
+  image: "projects/images/titan-logo.jpg"
 ---
-
-<style>
-  .cover { display: block; width: 100%; border-radius: 16px; margin: 1rem 0; }
-  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1rem 0; }
-  .gallery figure { margin: 0; }
-  .gallery img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border: 1px solid #8884; border-radius: 12px; }
-  .gallery figcaption { text-align: center; font-size: .9rem; opacity: .7; }
-  .clip { display: block; width: 100%; border-radius: 12px; margin: 1rem 0; }
-</style>
-
-<img src="/projects/images/titan-logo.jpg" alt="Titan Rebellion logo" class="cover">
 
 A round-based **Roblox** game inspired by **Attack on Titan**, made by my friend **SynnH**.
 
@@ -26,11 +19,9 @@ I helped for a few months during September 2025 to January 2026 and then left to
 
 ## What I made
 
-My main work (DataStores and networking) has little to show on screen, so here are the visual parts.
+My main work (DataStores, networking and internal game logic) has little to show on screen, so here are the visual parts.
 
-{{< callout type="info" >}}
-Some of this is early-stage work and not final.
-{{< /callout >}}
+> **Note:** some of this is early-stage work and not final.
 
 ### User interface
 
@@ -51,7 +42,7 @@ Some UI showcase, recorded by my friend:
 
 ### Horse system
 
-A horse system inspired by [this YouTube video](https://www.youtube.com/watch?v=JsrM3M3L1oA). Recorded by my friend.
+A horse system inspired by [this YouTube video](https://www.youtube.com/watch?v=JsrM3M3L1oA). Recorded by my friend. (video speeded for file size reasons)
 
 <video controls preload="metadata" class="clip">
   <source src="/projects/videos/horse.mp4" type="video/mp4">

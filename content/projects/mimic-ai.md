@@ -6,7 +6,7 @@ Monster AI for Roblox horror games that patrols the map, listens for noises and 
 ## The inspiration
 
 One of the main reasons I started developing on Roblox was **The Mimic**, a horror game about four beasts created by an evil god in 1621 and sealed across Japan by samurai, until the seals weaken centuries later.
-
+The game has 4 "books" with 4 chapters each, each book tells a story about how one of the beasts breaks free in the modern world and tries to destroy it while the player tries to stop them.
 | Book | Beast | Status (December 2026) |
 |---|---|---|
 | 1. Control | Kintoru | 4 chapters |
@@ -14,7 +14,7 @@ One of the main reasons I started developing on Roblox was **The Mimic**, a horr
 | 3. Rage | Netamo | Only Chapter 1 released |
 | 4. Rebirth | Yuma | Not started |
 
-What caught my attention was its monster AI. At first it was simple: patrol the map, chase any player it found, and stop only after killing them, losing them or seeing them reach a safe zone. Later it learned to hear footsteps and open doors, and they also added more unique types of AI to the game.
+What caught my attention was its monster AI. At first it was simple: patrol the map, chase any player it found, and stop only after killing them, losing them or seeing them reach a safe zone. Later the developers added the ability to hear footsteps, open doors, smart anti-stuck and much more. Later, they also added more unique types of AI to the game.
 
 I wanted to build my own, and I've made many versions since.
 
@@ -52,7 +52,5 @@ I also released a simpler version. I made this setup tutorial some years ago:
 
 ### Games using it
 
-{{< cards >}}
-  {{< card link="https://www.roblox.com/es/games/129954712894461/Lost-in-the-Desert-Abu-Fanous" title="Lost in the Desert" >}}
-  {{< card link="https://www.roblox.com/games/8703553621/Forsaken" title="Forsaken - Horror" >}}
-{{< /cards >}}
+- [Lost in the Desert](https://www.roblox.com/es/games/129954712894461/Lost-in-the-Desert-Abu-Fanous)
+- [Forsaken - Horror](https://www.roblox.com/games/8703553621/Forsaken)

@@ -2,36 +2,49 @@ baseURL = 'https://justaman5.github.io/'
 locale = 'en-us'
 title = "Portfolio"
 
-theme="hextra"
+theme="PaperMod"
 
 [markup.goldmark.renderer]
   unsafe = true    # allows HTML in your Markdown files
 
-[[menu.main]]               # each block is one top-bar link
-  name = "Projects"
-  pageRef = "/projects"     # points to content/projects
-  weight = 1                # lower numbers appear first
+[params.profileMode]          # PaperMod's home page
+  enabled = true
+  title = "Hi, I'm Pol 👋"
+  subtitle = "Learning to be a future backend and low-level developer."
+  imageUrl = "images/me.jpeg"
+  imageWidth = 260
+  imageHeight = 260
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]   # search needs the JSON
 
 [[menu.main]]
   name = "About me"
-  pageRef = "/about"
+  url = "about/"
+  weight = 1
+[[menu.main]]
+  name = "Projects"
+  url = "projects/"
   weight = 2
-  
 [[menu.main]]
   name = "Contact"
-  pageRef = "/contact"
+  url = "contact/"
   weight = 3
-  
 [[menu.main]]
   name = "Search"
+  url = "search/"
   weight = 4
-  [menu.main.params]
-    type = "search"
 
-[[menu.main]]
-  name = "GitHub"
-  weight = 5
+[[params.profileMode.buttons]]
+  name = "About me"
+  url = "about/"
+[[params.profileMode.buttons]]
+  name = "Projects"
+  url = "projects/"
+[[params.profileMode.buttons]]
+  name = "Contact"
+  url = "contact/"
+
+[[params.socialIcons]]
+  name = "github"
   url = "https://github.com/justaman5"
-  [menu.main.params]
-    icon = "github"
-

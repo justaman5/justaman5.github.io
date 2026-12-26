@@ -1,0 +1,5 @@
+.entry-cover img, img.cover {
+  max-height: 300px;       /* change to resize */
+  width: auto;
+  margin-inline: auto;     /* centres it */
+}
