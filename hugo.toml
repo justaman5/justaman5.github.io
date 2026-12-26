@@ -13,8 +13,8 @@ theme="PaperMod"
   subtitle = """
 Learning to be a future backend and low-level developer, studying SMX in Spain.<br>
 I spent 2-3 years making games on the Roblox engine, and now I'm focused on systems and servers.<br><br>
-**Skills:** C · C++ · Lua/Luau · Linux · Neovim<br>
-**Learning next:** Go · Rust · Python · Git and GitHub
+**Skills:** C · C++ · Lua/Luau · Linux · Neovim · Git and GitHub<br>
+**Learning next:** Go · Rust · Python
 """
   imageUrl = "images/me.jpeg"
   imageWidth = 260
