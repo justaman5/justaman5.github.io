@@ -1,7 +1,7 @@
 ---
 title: Titan Rebellion
 summary: "Inactive · A Roblox game inspired by Attack on Titan"
-weight: 3          # lower goes first, so use 1 for your pinned one
+weight: 2          # lower goes first, so use 1 for your pinned one
 cover:
   image: "projects/images/titan-logo.jpg"
 ---

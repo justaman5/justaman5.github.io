@@ -1,5 +1,7 @@
 ---
 title: middleman.nvim
+summary: "Active · a Neovim plugin to manage building projects."
+weight: 1          # lower goes first, so use 1 for your pinned one
 ---
 
 > **WARNING** 

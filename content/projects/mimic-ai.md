@@ -1,5 +1,7 @@
 ---
 title: AI for Horror Games
+summary: "Active · a Neovim plugin to manage building projects."
+weight: 3
 ---
 
 Monster AI for Roblox horror games that patrols the map, listens for noises and hunts players down.
